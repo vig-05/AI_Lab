@@ -1,0 +1,44 @@
+TIC-TAC-TOE : cells are numbered 1 to 9
+
+    |   |  
+ ---+---+---
+    |   |  
+ ---+---+---
+    |   |  
+
+Player X, enter cell (1-9) : 
+  X |   |  
+ ---+---+---
+    |   |  
+ ---+---+---
+    |   |  
+
+Player O, enter cell (1-9) : 
+  X |   |  
+ ---+---+---
+    | O |  
+ ---+---+---
+    |   |  
+
+Player X, enter cell (1-9) : 
+  X | X |  
+ ---+---+---
+    | O |  
+ ---+---+---
+    |   |  
+
+Player O, enter cell (1-9) : 
+  X | X |  
+ ---+---+---
+    | O | O
+ ---+---+---
+    |   |  
+
+Player X, enter cell (1-9) : 
+  X | X | X
+ ---+---+---
+    | O | O
+ ---+---+---
+    |   |  
+
+Player X wins the game.

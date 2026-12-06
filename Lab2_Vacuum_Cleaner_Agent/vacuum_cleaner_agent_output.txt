@@ -1,0 +1,6 @@
+Initial state : A = Dirty , B = Dirty , Agent in room A
+Step 1 : Room A is Dirty -> Action : Suck
+Step 2 : Room A is Clean -> Action : Move Right
+Step 3 : Room B is Dirty -> Action : Suck
+Goal state    : A = Clean , B = Clean
+Total performance cost = 3
