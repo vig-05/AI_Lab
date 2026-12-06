@@ -1,0 +1,20 @@
+Knowledge Base :
+    (Q => P)
+    (P => ~Q)
+    (Q | R)
+
+Truth table :
+  P   |   Q   |   R   | (Q => P) | (P => ~Q) | (Q | R) |   KB 
+--------------------------------------------------------------
+  T   |   T   |   T   |    T     |     F     |    T    |   F  
+  T   |   T   |   F   |    T     |     F     |    T    |   F  
+  T   |   F   |   T   |    T     |     T     |    T    |   T     <-- model of KB
+  T   |   F   |   F   |    T     |     T     |    F    |   F  
+  F   |   T   |   T   |    F     |     T     |    T    |   F  
+  F   |   T   |   F   |    F     |     T     |    T    |   F  
+  F   |   F   |   T   |    T     |     T     |    T    |   T     <-- model of KB
+  F   |   F   |   F   |    T     |     T     |    F    |   F  
+
+Does KB entail R ?   YES, it is entailed
+Does KB entail (R => P) ?   NO, it is not entailed
+Does KB entail (Q => R) ?   YES, it is entailed

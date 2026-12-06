@@ -1,0 +1,24 @@
+Initial state, cost = 6
+   . . . Q . . . Q
+   . . . . Q Q . .
+   . Q . . . . . .
+   . . . . . . . .
+   . . . . . . . .
+   Q . . . . . Q .
+   . . Q . . . . .
+   . . . . . . . .
+
+Iterations performed      = 3949
+Worse states accepted     = 1402
+Final state, cost = 0
+   . . . . . Q . .
+   . . . Q . . . .
+   . . . . . . Q .
+   Q . . . . . . .
+   . . Q . . . . .
+   . . . . Q . . .
+   . Q . . . . . .
+   . . . . . . . Q
+
+Goal state reached : no two queens attack each other
+Queen positions (column : row) = [(0, 3), (1, 6), (2, 4), (3, 1), (4, 5), (5, 0), (6, 2), (7, 7)]

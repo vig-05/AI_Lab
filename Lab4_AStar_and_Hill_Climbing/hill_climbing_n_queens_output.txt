@@ -1,0 +1,47 @@
+Solving the 4 - Queens problem using Hill Climbing
+
+Initial state (restart 0 ) cost = 2
+   . Q . Q
+   Q . . .
+   . . Q .
+   . . . .
+
+Moved to a better state, cost = 1
+   . . . Q
+   Q . . .
+   . . Q .
+   . Q . .
+
+Local minimum reached with cost = 1 , restarting
+
+Initial state (restart 1 ) cost = 6
+   . . . .
+   . . . .
+   . . . .
+   Q Q Q Q
+
+Moved to a better state, cost = 3
+   . Q . .
+   . . . .
+   . . . .
+   Q . Q Q
+
+Moved to a better state, cost = 1
+   . Q . .
+   . . . .
+   Q . . .
+   . . Q Q
+
+Moved to a better state, cost = 0
+   . Q . .
+   . . . Q
+   Q . . .
+   . . Q .
+
+Goal state reached with cost = 0 after 1 restart(s)
+   . Q . .
+   . . . Q
+   Q . . .
+   . . Q .
+
+Queen positions (column : row) = [(0, 2), (1, 0), (2, 3), (3, 1)]

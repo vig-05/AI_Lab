@@ -1,0 +1,38 @@
+Knowledge base in clause form :
+   C1 : ~Food(x) v Likes(John, x)
+   C2 : Food(Apple)
+   C3 : Food(Vegetables)
+   C4 : ~Eats(x, y) v Killed(x) v Food(y)
+   C5 : Eats(Anil, Peanuts)
+   C6 : Alive(Anil)
+   C7 : ~Eats(Anil, x) v Eats(Harry, x)
+   C8 : ~Alive(x) v ~Killed(x)
+   C9 : Killed(x) v Alive(x)
+
+Goal to prove  : Likes(John, Peanuts)
+Negated goal   : ~Likes(John, Peanuts)
+
+Resolution proof :
+
+   Resolve : ~Food(x) v Likes(John, x)
+      with : ~Likes(John, Peanuts)
+     gives : ~Food(Peanuts)
+
+   Resolve : ~Eats(x, y) v Killed(x) v Food(y)
+      with : Eats(Anil, Peanuts)
+     gives : Killed(Anil) v Food(Peanuts)
+
+   Resolve : Alive(Anil)
+      with : ~Alive(x) v ~Killed(x)
+     gives : ~Killed(Anil)
+
+   Resolve : Killed(Anil) v Food(Peanuts)
+      with : ~Killed(Anil)
+     gives : Food(Peanuts)
+
+   Resolve : ~Food(Peanuts)
+      with : Food(Peanuts)
+     gives : [ ] (empty clause)
+
+Empty clause derived, so the negated goal is false.
+Hence Likes(John, Peanuts) is PROVED by resolution.

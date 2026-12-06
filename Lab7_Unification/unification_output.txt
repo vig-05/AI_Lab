@@ -1,0 +1,16 @@
+UNIFY( Eats(x, Apple) , Eats(Riya, y) )
+   MGU    : { x/Riya, y/Apple }
+   Unified: Eats(Riya, Apple)
+
+UNIFY( P(x, h(y)) , P(a, f(z)) )
+   Result : FAILURE, the expressions cannot be unified
+
+UNIFY( p(f(a), g(y)) , p(x, x) )
+   Result : FAILURE, the expressions cannot be unified
+
+UNIFY( Knows(John, x) , Knows(x, Elisabeth) )
+   Result : FAILURE, the expressions cannot be unified
+
+UNIFY( Q(x) , Q(F(x)) )
+   Result : FAILURE, the expressions cannot be unified
+

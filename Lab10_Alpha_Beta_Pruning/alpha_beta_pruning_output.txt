@@ -1,0 +1,24 @@
+Alpha-Beta pruning on the given game tree
+
+MAX node Root  (alpha=-inf, beta=inf)
+  MIN node Root.1  (alpha=-inf, beta=inf)
+    MAX node Root.1.1  (alpha=-inf, beta=inf)
+      Leaf Root.1.1.1 = 10
+      Leaf Root.1.1.2 = 9
+    MAX node Root.1.1 value = 10
+    MAX node Root.1.2  (alpha=-inf, beta=10)
+      Leaf Root.1.2.1 = 14
+      PRUNED branch Root.1.2.2  (alpha=14 >= beta=10)
+    MAX node Root.1.2 value = 14
+  MIN node Root.1 value = 10
+  MIN node Root.2  (alpha=10, beta=inf)
+    MAX node Root.2.1  (alpha=10, beta=inf)
+      Leaf Root.2.1.1 = 5
+      Leaf Root.2.1.2 = 4
+    MAX node Root.2.1 value = 5
+    PRUNED branch Root.2.2  (alpha=10 >= beta=5)
+  MIN node Root.2 value = 5
+MAX node Root value = 10
+
+Value of the root MAX node = 10
+Branches pruned : Root.1.2.2, Root.2.2

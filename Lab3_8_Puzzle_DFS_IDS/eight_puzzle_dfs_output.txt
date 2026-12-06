@@ -1,0 +1,47 @@
+Initial State :
+   2 8 3
+   1 6 4
+   _ 7 5
+
+Goal State :
+   1 2 3
+   8 _ 4
+   7 6 5
+
+Solution found using DFS in 6 moves
+
+Step 0 :
+   2 8 3
+   1 6 4
+   _ 7 5
+
+Step 1 :
+   2 8 3
+   1 6 4
+   7 _ 5
+
+Step 2 :
+   2 8 3
+   1 _ 4
+   7 6 5
+
+Step 3 :
+   2 _ 3
+   1 8 4
+   7 6 5
+
+Step 4 :
+   _ 2 3
+   1 8 4
+   7 6 5
+
+Step 5 :
+   1 2 3
+   _ 8 4
+   7 6 5
+
+Step 6 :
+   1 2 3
+   8 _ 4
+   7 6 5
+

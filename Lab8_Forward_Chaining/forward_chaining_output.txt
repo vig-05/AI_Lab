@@ -1,0 +1,21 @@
+Knowledge Base - Facts :
+    Owns(A, T1)
+    Missile(T1)
+    American(Robert)
+    Enemy(A, America)
+
+Knowledge Base - Rules :
+    American(p) ^ Weapon(q) ^ Sells(p, q, r) ^ Hostile(r) => Criminal(p)
+    Missile(x) ^ Owns(A, x) => Sells(Robert, x, A)
+    Missile(x) => Weapon(x)
+    Enemy(x, America) => Hostile(x)
+
+Query to prove : Criminal(Robert)
+
+Forward chaining proof :
+Step 1 : Missile(T1) ^ Owns(A, T1) => Sells(Robert, T1, A)
+Step 2 : Missile(T1) => Weapon(T1)
+Step 3 : Enemy(A, America) => Hostile(A)
+Step 4 : American(Robert) ^ Weapon(T1) ^ Sells(Robert, T1, A) ^ Hostile(A) => Criminal(Robert)
+
+The query Criminal(Robert) is PROVED by forward chaining.
